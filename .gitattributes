@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.jpg binary
+*.b64 binary
+index.html linguist-generated=true
