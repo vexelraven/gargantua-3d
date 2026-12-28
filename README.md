@@ -1,8 +1,10 @@
 # Gargantua · 卡冈图雅
 
+**[▶ 在线体验卡冈图雅黑洞](https://vexelraven.github.io/gargantua-3d/)**　拖动旋转视角，滚轮缩放，按空格暂停。
+
 在浏览器里绕黑洞飞行，观察同一片吸积盘如何在黑洞上方和下方形成光弧。吸积盘持续差速旋转，视角变化时，WebGL 2 会实时计算光线偏折和背景星空。
 
-![卡冈图雅交互网页预览](preview.jpg)
+[![点击进入卡冈图雅交互网页](preview.jpg)](https://vexelraven.github.io/gargantua-3d/)
 
 ## 运行
 
